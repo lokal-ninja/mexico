@@ -1,11 +1,11 @@
 id: 12497463835
 type: node
-latitude: 20.5492
-longitude: -100.43029
+latitude: 20.54905
+longitude: -100.4327
 postcode: "76900"
 city: CORREGIDORA
 street: Av Don Bosco
-housenumber: 301-61A
+housenumber: "42"
 phone: "+524425956735"
-opening_hours: Mo-Su 10:00-21:00
-website: ""
+opening_hours: Mo-Sa 11:00-21:00; Su 12:00-20:00
+website: https://tatuajesqueretaro.mx
