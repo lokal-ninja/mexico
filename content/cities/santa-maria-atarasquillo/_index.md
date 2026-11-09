@@ -1,6 +1,6 @@
 ---
-title: Santa María Atarasquillo
+title: Santa Maria Atarasquillo
 url: /santa-maria-atarasquillo/
-latitude: 19.322
-longitude: -99.468
+latitude: 19.33
+longitude: -99.469
 ---
