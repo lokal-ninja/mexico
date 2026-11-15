@@ -1,6 +1,6 @@
 ---
 title: San Nicolás Peralta
 url: /san-nicolas-peralta/
-latitude: 19.357
-longitude: -99.482
+latitude: 19.358
+longitude: -99.485
 ---
