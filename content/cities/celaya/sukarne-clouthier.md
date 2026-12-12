@@ -1,5 +1,5 @@
 ---
-title: "Sukarne Clouthier"
+title: "SuKarne Clouthier"
 url: /celaya/sukarne-clouthier/
 shop: carnicero
 ---
