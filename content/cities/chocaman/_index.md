@@ -1,6 +1,6 @@
 ---
 title: Chocamán
 url: /chocaman/
-latitude: 19.014
-longitude: -97.029
+latitude: 19.013
+longitude: -97.03
 ---

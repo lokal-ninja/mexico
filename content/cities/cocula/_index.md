@@ -1,6 +1,6 @@
 ---
 title: Cocula
 url: /cocula/
-latitude: 20.372
-longitude: -103.823
+latitude: 20.377
+longitude: -103.814
 ---

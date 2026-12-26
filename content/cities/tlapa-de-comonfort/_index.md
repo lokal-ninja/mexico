@@ -1,6 +1,6 @@
 ---
-title: Tlapa de Comonfort
+title: TLAPA DE COMONFORT
 url: /tlapa-de-comonfort/
-latitude: 17.55
-longitude: -98.576
+latitude: 17.542
+longitude: -98.61
 ---

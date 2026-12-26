@@ -1,6 +1,6 @@
 ---
 title: San Mateo Ataraquillo
 url: /san-mateo-ataraquillo/
-latitude: 19.324
-longitude: -99.459
+latitude: 19.322
+longitude: -99.46
 ---
